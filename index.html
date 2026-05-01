@@ -1,0 +1,724 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <meta name="description" data-i18n-content="mainPageMetaDescription" content="Mr Paw Pet Grooming: grooming móvil para perros y gatos. Galería, reservas y contacto directo.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://mrpawgrooming.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_US">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Mr Paw Pet Grooming">
+    <meta property="og:title" content="Mr Paw Pet Grooming | Grooming móvil para perros y gatos">
+    <meta property="og:description" content="Grooming móvil para perros y gatos en Sunny Isles Beach y alrededores. Conoce servicios, precios, testimonios y contacto directo.">
+    <meta property="og:url" content="https://mrpawgrooming.com/">
+    <meta property="og:image" content="/img/pet.png">
+    <meta property="og:image:alt" content="Mr Paw Pet Grooming">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mr Paw Pet Grooming | Grooming móvil para perros y gatos">
+    <meta name="twitter:description" content="Grooming móvil para perros y gatos en Sunny Isles Beach y alrededores.">
+    <meta name="twitter:image" content="/img/pet.png">
+    <title>Mr Paw Pet Grooming | Mobile Grooming for Dogs & Cats</title>
+    <link rel="icon" type="image/png" href="img/logo.png?v=20260402134318">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=20260402134318">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "PetGrooming",
+            "name": "Mr Paw Pet Grooming",
+            "description": "Grooming móvil para perros y gatos en Sunny Isles Beach y alrededores.",
+            "telephone": "+1-305-360-5021",
+            "email": "mrpawgrooming@outlook.com",
+            "areaServed": {
+                "@type": "City",
+                "name": "Sunny Isles Beach"
+            },
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Sunny Isles Beach",
+                "addressRegion": "FL",
+                "addressCountry": "US"
+            },
+            "sameAs": [
+                "https://www.instagram.com/mrpawgrooming",
+                "https://www.facebook.com/people/Mr-Paw-Grooming/61575730335062/"
+            ],
+            "hasOfferCatalog": {
+                "@type": "OfferCatalog",
+                "name": "Servicios de grooming",
+                "itemListElement": [
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Grooming completo"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Baño y secado"
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Grooming para gatos"
+                        }
+                    }
+                ]
+            }
+        }
+    </script>
+</head>
+<body data-i18n-title="mainPageDocTitle">
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html#inicio" aria-label="Ir al inicio de Mr Paw" data-i18n-aria-label="brandHomeLabel">
+                <img class="brand-logo" src="img/logo.png?v=20260402134318" alt="Logo de Mr Paw" data-i18n-alt="brandLogoAlt">
+                <span>
+                    <strong>Mr Paw</strong>
+                    <small data-i18n="brandTagline">Pet Grooming</small>
+                </span>
+            </a>
+
+            <ul class="menu" id="navMenu">
+                <li><a class="nav-link active" href="#inicio" data-i18n="navHome">Inicio</a></li>
+                <li><a class="nav-link" href="about.html" data-i18n="navAboutPage">Nosotros</a></li>
+                <li><a class="nav-link" href="#servicios" data-i18n="navServices">Servicios</a></li>
+                <li><a class="nav-link" href="galeria.html" data-i18n="navPortfolio">Galería</a></li>
+                <li><a class="nav-link" href="tipo-terminos.html" data-i18n="navForm">Agendar</a></li>
+                <li><a class="nav-link" href="#contacto" data-i18n="navContact">Contacto</a></li>
+            </ul>
+
+            <div class="nav-lang">
+                <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria-label="languageSelectorLabel">
+                    <button id="langEs" class="lang-btn" type="button">ES</button>
+                    <button id="langEn" class="lang-btn active" type="button">EN</button>
+                    <button id="langRu" class="lang-btn" type="button">RU</button>
+                    <button id="langPt" class="lang-btn" type="button">PT</button>
+                </div>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="service-strip" aria-label="Información de servicio y contacto">
+        <div class="container service-strip-inner">
+            <div class="service-strip-marquee" aria-label="Áreas de servicio">
+                <div class="service-strip-track">
+                    <div class="service-strip-group">
+                        <span class="service-strip-label" data-i18n="contactArea">Área de servicio</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Sunny Isles Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Aventura</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Bal Harbour</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Bay Harbor Islands</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Miami Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">North Miami Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Hallandale</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Hollywood</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                    </div>
+                    <div class="service-strip-group" aria-hidden="true">
+                        <span class="service-strip-label" data-i18n="contactArea">Área de servicio</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Sunny Isles Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Aventura</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Bal Harbour</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Bay Harbor Islands</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Miami Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">North Miami Beach</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Hallandale</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                        <span class="service-strip-item">Hollywood</span>
+                        <span class="service-strip-separator" aria-hidden="true">•</span>
+                    </div>
+                </div>
+            </div>
+            <p class="service-strip-contact"><span data-i18n="topContactLabel">Contacto</span>: Leon | <a href="tel:+13053605021">305-360-5021</a> | <a href="mailto:mrpawgrooming@outlook.com">mrpawgrooming@outlook.com</a></p>
+        </div>
+    </div>
+
+    <div class="floating-socials" role="navigation" aria-label="Redes sociales" data-i18n-aria-label="socialNavLabel">
+        <a class="floating-btn floating-facebook" href="https://www.facebook.com/people/Mr-Paw-Grooming/61575730335062/" target="_blank" rel="noopener noreferrer" aria-label="Ver Facebook" data-i18n-aria-label="facebookAriaLabel" title="Facebook" data-i18n-title-attr="facebookTitle">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+        </a>
+        <a class="floating-btn floating-instagram" href="https://www.instagram.com/mrpawgrooming" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram" data-i18n-aria-label="instagramAriaLabel" title="Instagram" data-i18n-title-attr="instagramTitle">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        </a>
+        <a class="floating-btn floating-maps" href="https://www.google.com/maps/place/Mr+Paw+Pet+Grooming/@25.952388,-80.124829,17z/data=!3m1!4b1!4m6!3m5!1s0x88d9ad003a3cc163:0xb6fb6e5cae99fe3f!8m2!3d25.9523832!4d-80.1222487!16s%2Fg%2F11xlgq8nc4?entry=ttu&amp;g_ep=EgoyMDI2MDIyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="Abrir Google Maps" data-i18n-aria-label="mapsAriaLabel" title="Google Maps" data-i18n-title-attr="mapsTitle">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+        </a>
+        <a class="floating-btn floating-whatsapp floating-whatsapp-fixed" href="https://wa.me/13053605021" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" data-i18n-aria-label="whatsappAriaLabel" title="WhatsApp" data-i18n-title-attr="whatsappTitle">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+    </div>
+
+    <header class="hero" id="inicio">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+            <source src="https://videos.pexels.com/video-files/35290094/14951282_2160_3840_30fps.mp4" type="video/mp4">
+        </video>
+        <div class="container hero-grid">
+            <div class="hero-copy" data-reveal>
+                <p class="eyebrow" data-i18n="heroEyebrow">Grooming móvil para perros y gatos</p>
+                <div class="hero-content-grid">
+                    <div class="hero-main-copy">
+                        <h1 class="hero-title" data-i18n="heroTitle">Rated # 1 Mobile Pet Grooming In Sunny Isles Beach</h1>
+                        <p class="hero-lead" data-i18n="heroText">
+                            En Mr Paw Pet Grooming ofrecemos grooming móvil para perros y gatos. Vamos hasta tu puerta para darte una experiencia cómoda, segura y sin estrés.
+                        </p>
+                    </div>
+                    <div class="hero-side-copy">
+                        <ul class="hero-points">
+                            <li data-i18n="heroPoint1">Cuidado profesional en la puerta de tu casa</li>
+                            <li data-i18n="heroPoint2">Atención personalizada por Leon</li>
+                            <li data-i18n="heroPoint3">Servicio móvil a domicilio</li>
+                        </ul>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="tipo-terminos.html" data-i18n="navForm">Agendar</a>
+                            <a class="btn btn-soft" href="https://wa.me/13053605021" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                            <a class="btn btn-outline" href="tel:+13053605021" data-i18n="heroCtaCall">Llamar ahora</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="quien">
+            <div class="container split">
+                <div class="about-story" data-reveal>
+                    <p class="kicker" data-i18n="aboutKicker">Nuestra esencia</p>
+                    <div class="about-title-wrap">
+                        <h2 data-i18n="aboutTitle">Quién es</h2>
+                        <img class="about-title-image" src="img/texto.png?v=20260402134318" alt="Mr Paw">
+                    </div>
+                    <p data-i18n="aboutText1">
+                        Mr Paw Pet Grooming nació del amor real por los animales y la idea de ofrecer un grooming móvil que se sienta humano, cómodo y premium para cada familia.
+                    </p>
+                    <p data-i18n="aboutText2">
+                        Leon cuida a cada mascota como si fuera propia: con paciencia, técnica profesional y una energía tranquila que genera confianza desde el primer minuto.
+                    </p>
+                    <p class="about-highlight" data-i18n="aboutHighlight">
+                        Tu mascota se ve increíble, se siente mejor y tú vives la experiencia sin estrés, sin traslados y con atención 100% personalizada.
+                    </p>
+                    <figure class="client-vehicle-photo">
+                        <img src="img/foto.jpg?v=20260402134318" alt="Vehículo de trabajo de Mr Paw" loading="lazy" decoding="async">
+                    </figure>
+                </div>
+                <div class="pillars" data-reveal>
+                    <article>
+                        <h3 data-i18n="pillar1Title">Confianza</h3>
+                        <p data-i18n="pillar1Text">Te explicamos cada paso y trabajamos con un trato cercano, claro y respetuoso.</p>
+                    </article>
+                    <article>
+                        <h3 data-i18n="pillar2Title">Profesionalismo</h3>
+                        <p data-i18n="pillar2Text">Herramientas, higiene y acabados de alto nivel para resultados visibles en cada visita.</p>
+                    </article>
+                    <article>
+                        <h3 data-i18n="pillar3Title">Tranquilidad</h3>
+                        <p data-i18n="pillar3Text">Menos ruido, menos ansiedad y más bienestar al atender a tu mascota en su entorno seguro.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section services" id="servicios">
+            <div class="container">
+                <p class="kicker" data-i18n="servicesKicker">Servicios</p>
+                <h2 data-reveal data-i18n="servicesTitle">Diferentes servicios que prestamos</h2>
+                <div class="services-grid">
+                    <article class="service-card" data-reveal>
+                        <h3 data-i18n="service1Title">Grooming completo</h3>
+                        <p data-i18n="service1Text">Baño, corte, recorte de uñas, limpieza de oídos y detalle final.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <h3 data-i18n="service2Title">Baño y secado</h3>
+                        <p data-i18n="service2Text">Limpieza profunda y secado profesional para un pelaje saludable.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <h3 data-i18n="service4Title">Grooming para gatos</h3>
+                        <p data-i18n="service4Text">Servicio especializado para gatos con manejo suave y seguro.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <h3 data-i18n="service5Title">Servicios adicionales</h3>
+                        <p class="service-addons-list" data-i18n="service5Text">• Desenredado
+• Eliminación de pelo muerto
+• Cepillado de dientes
+• Tratamiento contra pulgas y garrapatas
+• Limpieza dental sin anestesia (NADC) para perros y gatos</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <h3 data-i18n="service6Title">Productos premium</h3>
+                        <p data-i18n="service6Text">Productos premium e hipoalergénicos para piel y pelaje sensibles.</p>
+                    </article>
+                </div>
+
+                <div class="pricing-panel" data-reveal>
+                    <div class="pricing-header">
+                        <p class="pricing-kicker" data-i18n="pricingKicker">Guía de precios</p>
+                        <h3 data-i18n="pricingTitle">Precios de grooming</h3>
+                        <p data-i18n="pricingText">Tarifas orientativas por servicio y tamaño. El valor final puede ajustarse según el estado del pelaje y las necesidades de tu mascota.</p>
+                    </div>
+
+                    <div class="pricing-grid">
+                        <article class="pricing-card">
+                            <h3 data-i18n="pricingCard1Title">Grooming completo</h3>
+                            <p class="pricing-includes-label" data-i18n="pricingIncludesLabel">Incluye</p>
+                            <p class="pricing-includes" data-i18n="pricingCard1Includes">Corte corporal, cepillado, recorte sanitario, recorte de uñas, depilación y limpieza de oídos.</p>
+                            <ul class="price-list" aria-label="Precios de grooming completo" data-i18n-aria-label="fullServicePricingLabel">
+                                <li><span data-i18n="sizeToySmall">Toy / Pequeño</span><strong>$75.00</strong></li>
+                                <li><span data-i18n="sizeMedium">Mediano</span><strong>$85.00</strong></li>
+                                <li><span data-i18n="sizeLarge">Grande</span><strong>$95.00</strong></li>
+                                <li><span data-i18n="sizeExtraLarge">Extra grande</span><strong data-i18n="priceVaries">Varía</strong></li>
+                            </ul>
+                        </article>
+
+                        <article class="pricing-card">
+                            <h3 data-i18n="pricingCard2Title">Baño y secado</h3>
+                            <p class="pricing-includes-label" data-i18n="pricingIncludesLabel">Incluye</p>
+                            <p class="pricing-includes" data-i18n="pricingCard2Includes">Cepillado, baño, recorte de uñas, depilación y limpieza de oídos.</p>
+                            <ul class="price-list" aria-label="Precios de baño y secado" data-i18n-aria-label="bathBlowoutPricingLabel">
+                                <li><span data-i18n="sizeToySmall">Toy / Pequeño</span><strong>$55.00</strong></li>
+                                <li><span data-i18n="sizeMedium">Mediano</span><strong>$65.00</strong></li>
+                                <li><span data-i18n="sizeLarge">Grande</span><strong>$85.00</strong></li>
+                                <li><span data-i18n="sizeExtraLarge">Extra grande</span><strong data-i18n="priceVaries">Varía</strong></li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <div class="pricing-detail-wrap">
+                        <h4 class="pricing-detail-title" data-i18n="pricingDetailTitle">Tarifa detallada por peso y especie</h4>
+                        <p class="pricing-detail-text" data-i18n="pricingDetailText">Guía rápida con duración estimada por categoría. El valor final se confirma según condición del pelaje y comportamiento.</p>
+
+                        <div class="detailed-pricing-grid">
+                            <article class="detailed-pricing-card">
+                                <h5 data-i18n="pricingSmallTitle">Perros pequeños</h5>
+                                <img class="detailed-pricing-photo" src="img/pequenos.jpg?v=20260402134318" alt="Perro pequeño" loading="lazy" decoding="async">
+                                <p class="weight-range" data-i18n="pricingSmallWeight">Hasta 20 libras</p>
+                                <ul class="detail-price-list">
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingSmallFullMain">Grooming completo · $75</span>
+                                            <span class="detail-service-time" data-i18n="pricingSmallFullTime">1 hora 30 min</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogFullIncludes">Grooming completo incluye: corte corporal, cepillado, recorte sanitario, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingSmallBathMain">Baño y peinado · $55</span>
+                                                <span class="detail-service-time" data-i18n="pricingSmallBathTime">1 hora</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogBathIncludes">Baño y peinado incluye: cepillado, baño, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                </ul>
+                            </article>
+
+                            <article class="detailed-pricing-card">
+                                <h5 data-i18n="pricingMediumTitle">Perros medianos</h5>
+                                <img class="detailed-pricing-photo" src="img/mediano.jpg?v=20260402134318" alt="Perro mediano" loading="lazy" decoding="async">
+                                <p class="weight-range" data-i18n="pricingMediumWeight">21 a 40 libras</p>
+                                <ul class="detail-price-list">
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingMediumFullMain">Grooming completo · $85</span>
+                                            <span class="detail-service-time" data-i18n="pricingMediumFullTime">1 hora 30 min</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogFullIncludes">Grooming completo incluye: corte corporal, cepillado, recorte sanitario, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingMediumBathMain">Baño y peinado · $65</span>
+                                            <span class="detail-service-time" data-i18n="pricingMediumBathTime">1 hora</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogBathIncludes">Baño y peinado incluye: cepillado, baño, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                </ul>
+                            </article>
+
+                            <article class="detailed-pricing-card">
+                                <h5 data-i18n="pricingLargeTitle">Perros grandes</h5>
+                                <img class="detailed-pricing-photo" src="img/grandes.jpg?v=20260402134318" alt="Perro grande" loading="lazy" decoding="async">
+                                <p class="weight-range" data-i18n="pricingLargeWeight">41 a 75 libras</p>
+                                <ul class="detail-price-list">
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingLargeFullMain">Grooming completo · $95</span>
+                                            <span class="detail-service-time" data-i18n="pricingLargeFullTime">2 horas</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogFullIncludes">Grooming completo incluye: corte corporal, cepillado, recorte sanitario, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                    <li class="detail-price-item">
+                                        <p class="detail-service-line">
+                                            <span class="detail-service-main" data-i18n="pricingLargeBathMain">Baño y peinado · $85</span>
+                                                <span class="detail-service-time" data-i18n="pricingLargeBathTime">1 hora</span>
+                                        </p>
+                                        <p class="detail-service-include" data-i18n="pricingDogBathIncludes">Baño y peinado incluye: cepillado, baño, corte y esmerilado de uñas, limpieza y depilación de oídos.</p>
+                                    </li>
+                                </ul>
+                            </article>
+
+                            <article class="detailed-pricing-card is-cats">
+                                <h5 data-i18n="pricingCatsTitle">Grooming para gatos</h5>
+                                <img class="detailed-pricing-photo" src="img/gatos.jpg?v=20260402134318" alt="Gato" loading="lazy" decoding="async">
+                                <p class="weight-range" data-i18n="pricingCatsWeight">Cuidado especializado felino</p>
+                                <ul class="detail-price-list">
+                                    <li data-i18n="pricingCatsKitty">Grooming para gatitos desde $75</li>
+                                    <li data-i18n="pricingCatsAdult">Aseo adulto desde $100</li>
+                                    <li data-i18n="pricingCatsFullCut">Corte de pelo completo · $120</li>
+                                </ul>
+                            </article>
+
+                            <article class="detailed-pricing-card is-addons">
+                                <h5 data-i18n="pricingAddOnsTitle">Add-ons</h5>
+                                <ul class="addons-list">
+                                    <li data-i18n="pricingAddon1">Desenredado desde $30 (30 a 60 min)</li>
+                                    <li data-i18n="pricingAddon2">Eliminación de pelo muerto desde $30 (30 a 60 min)</li>
+                                    <li data-i18n="pricingAddon3">Cepillado de dientes $15</li>
+                                    <li data-i18n="pricingAddon4">Tratamiento contra pulgas y garrapatas $30 (45 min)</li>
+                                    <li data-i18n="pricingAddon5">Limpieza dental sin anestesia (NADC) para perros y gatos</li>
+                                </ul>
+                            </article>
+                        </div>
+                    </div>
+
+                    <p class="pricing-note"><strong data-i18n="pricingNoteLabel">Importante:</strong> <span data-i18n="pricingNote">Pueden aplicarse cargos adicionales según la raza, el tamaño y la condición de tu perro.</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section why-choose" id="por-que-nos-eligen">
+            <div class="container why-choose-grid">
+                <div class="why-choose-media" data-reveal>
+                    <figure class="why-choose-pet-wrap">
+                        <img class="why-choose-pet" src="img/pet.png?v=20260402134318" alt="Perro feliz de Mr Paw" data-i18n-alt="whyChoosePetAlt" loading="lazy" decoding="async">
+                    </figure>
+                    <img class="why-choose-mark" src="img/texto.png?v=20260402134318" alt="Mr Paw" data-i18n-alt="whyChooseTextAlt" loading="lazy" decoding="async">
+                </div>
+
+                <div class="why-choose-copy" data-reveal>
+                    <p class="kicker" data-i18n="whyChooseKicker">Confianza que se nota</p>
+                    <h2 data-i18n="whyChooseTitle">¿Por qué los dueños de mascotas nos eligen?</h2>
+                    <p data-i18n="whyChooseLead">Porque combinamos trato humano, experiencia real y resultados visibles en cada cita de grooming móvil.</p>
+                    <ul class="why-choose-list">
+                        <li>
+                            <span class="why-choose-icon" aria-hidden="true"><i class="fa-solid fa-award"></i></span>
+                            <span class="why-choose-point" data-i18n="whyChoosePoint1">Atención personalizada y calmada para reducir el estrés de tu mascota.</span>
+                        </li>
+                        <li>
+                            <span class="why-choose-icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-heart"></i></span>
+                            <span class="why-choose-point" data-i18n="whyChoosePoint2">Puntualidad y comunicación clara antes, durante y después del servicio.</span>
+                        </li>
+                        <li>
+                            <span class="why-choose-icon" aria-hidden="true"><i class="fa-solid fa-truck-fast"></i></span>
+                            <span class="why-choose-point" data-i18n="whyChoosePoint3">Productos premium e higiene rigurosa en cada herramienta.</span>
+                        </li>
+                        <li>
+                            <span class="why-choose-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></span>
+                            <span class="why-choose-point" data-i18n="whyChoosePoint4">Comodidad total: grooming profesional directamente en tu puerta.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section portfolio" id="portfolio">
+            <div class="container">
+                <p class="kicker" data-i18n="portfolioKicker">Galería</p>
+                <h2 data-reveal data-i18n="portfolioTitle">Resultados</h2>
+                <div class="gallery-grid">
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/IMG_0632.jpeg?v=20260402134318" alt="Resultado de grooming 1" loading="lazy">
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/31f1be14-01a7-4da3-8d56-9024a0695262.jpeg?v=20260402134318" alt="Resultado de grooming 2" loading="lazy">
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/IMG_0902.jpeg?v=20260402134318" alt="Resultado de grooming 3" loading="lazy">
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/IMG_3507.jpeg?v=20260402134318" alt="Resultado de grooming 4" loading="lazy">
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/IMG_5762.jpeg?v=20260402134318" alt="Resultado de grooming 5" loading="lazy">
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/Imagenes%20del%20cliente/IMG_0887.jpeg?v=20260402134318" alt="Resultado de grooming 6" loading="lazy">
+                    </figure>
+                </div>
+
+                <h3 class="before-after-title" data-reveal data-i18n="beforeAfterTitle">Antes y despues</h3>
+                <div class="before-after-grid">
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/antes.jpeg?v=20260402134318" alt="Antes 1" loading="lazy">
+                        <figcaption><strong><span data-i18n="beforeLabel">Antes</span></strong></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/despues.jpeg?v=20260402134318" alt="Despues 1" loading="lazy">
+                        <figcaption><strong><span data-i18n="afterLabel">Despues</span></strong></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/antes1.jpeg?v=20260402134318" alt="Antes 2" loading="lazy">
+                        <figcaption><strong><span data-i18n="beforeLabel">Antes</span></strong></figcaption>
+                    </figure>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="img/despues1.jpeg?v=20260402134318" alt="Despues 2" loading="lazy">
+                        <figcaption><strong><span data-i18n="afterLabel">Despues</span></strong></figcaption>
+                    </figure>
+                </div>
+
+                <div class="portfolio-actions" data-reveal>
+                    <a class="btn btn-primary" href="galeria.html" data-i18n="viewFullGallery">Ver galería completa</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonios">
+            <div class="container">
+                <div class="testimonials-head" data-reveal>
+                    <p class="kicker" data-i18n="testimonialsKicker">Testimonios</p>
+                    <h2 data-i18n="testimonialsTitle">Lo que dicen nuestros clientes</h2>
+                    <p data-i18n="testimonialsText">Opiniones reales de familias que ya confiaron en Mr Paw Pet Grooming.</p>
+                </div>
+
+                <div class="testimonials-widget" data-reveal>
+                    <review-widget widget-id="widget-4a621e38-084b-4fe1-8304-64dd27ce079a"></review-widget>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq" id="faq">
+            <div class="container">
+                <p class="kicker" data-i18n="faqKicker">Preguntas frecuentes</p>
+                <h2 data-reveal data-i18n="faqTitle">FAQ antes de reservar tu cita</h2>
+                <div class="faq-list">
+                    <details class="faq-item" data-reveal>
+                        <summary data-i18n="faqQ1">¿Qué incluye el Full Service Grooming?</summary>
+                        <p data-i18n="faqA1">Incluye baño, corte, sanitary trim, nail trim, ear cleaning y acabado final según el tipo de mascota.</p>
+                    </details>
+                    <details class="faq-item" data-reveal>
+                        <summary data-i18n="faqQ2">¿Atienden perros y gatos?</summary>
+                        <p data-i18n="faqA2">Sí. Trabajamos con perros y gatos, adaptando técnica, tiempos y manejo a cada caso.</p>
+                    </details>
+                    <details class="faq-item" data-reveal>
+                        <summary data-i18n="faqQ3">¿Cómo confirmo disponibilidad para mi ubicación?</summary>
+                        <p data-i18n="faqA3">Escríbenos o llámanos para confirmar disponibilidad y coordinar tu cita.</p>
+                    </details>
+                    <details class="faq-item" data-reveal>
+                        <summary data-i18n="faqQ4">¿Cómo reservo una cita?</summary>
+                        <p data-i18n="faqA4">Revisa y acepta las cláusulas en la sección correspondiente, y luego contáctanos por teléfono o WhatsApp para agendar.</p>
+                    </details>
+                    <details class="faq-item" data-reveal>
+                        <summary data-i18n="faqQ5">¿El precio puede cambiar?</summary>
+                        <p data-i18n="faqA5">Sí. El valor final puede variar según estado del pelaje, tamaño, comportamiento y necesidades especiales.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section booking" id="clausulas">
+            <div class="container booking-grid">
+                <div data-reveal>
+                    <p class="kicker" data-i18n="bookingKicker">Cláusulas</p>
+                    <h2 data-i18n="bookingTitle">Cláusulas de servicio</h2>
+                    <p data-i18n="bookingText">
+                        Esta sección es solo de lectura. Aquí encontrarás las condiciones del servicio antes de agendar.
+                    </p>
+                </div>
+
+                <article class="booking-card" data-reveal>
+                    <h3 data-i18n="bookingCardTitle">Pet Grooming Release Form</h3>
+                    <p data-i18n="bookingCardText">
+                        Your pet's well being is a top priority to us. We want to assure you that every effort will be taken to make your pet's grooming session as pleasant as possible.
+                    </p>
+                    <p data-i18n="bookingIntro">
+                        Due to the unpredictable behavior of animals, unexpected situations may arise.
+                    </p>
+
+                    <h4 class="terms-section-title" data-i18n="riskTitle">Important risk notes</h4>
+                    <ul class="terms-list terms-list-bulleted">
+                        <li data-i18n="risk1">Medical Condition: Occasionally, grooming can expose a hidden medical problem or aggravate a current one. This can occur during or after grooming.</li>
+                        <li data-i18n="risk2">Senior Pet: I understand that senior pets are fragile and may have a greater chance of injury.</li>
+                        <li data-i18n="risk3">Fuzzy Pet: Because my pet is severely tangled and/or matted, it is at greater risk of injury. All precautions will be taken by the groomer; however, problems occasionally arise, during or after grooming, such as nicks and clipper irritation.</li>
+                    </ul>
+
+                    <h4 class="terms-section-title" data-i18n="paymentTitle">Payment</h4>
+                    <ol class="terms-list">
+                        <li data-i18n="payment1">I understand that due to the nature of pet grooming, all quoted prices prior to actually grooming my pet may vary. Final price will depend on the temperament of each pet and the condition of its coat. Upon physical inspection of my pet by the groomer, a price will be provided. Extra charges may apply for pets that are matted and/or difficult to manage. However, price changes will be informed to me either by a phone call or text message.</li>
+                        <li data-i18n="payment2">I understand Mr Paw Pet Grooming Corp has the right to refuse service to me and my pet at any time for any reason.</li>
+                    </ol>
+
+                    <h4 class="terms-section-title" data-i18n="liabilityTitle">Liability</h4>
+                    <ol class="terms-list">
+                        <li data-i18n="liability1">I (owner/parent) understand that if my pet has a history of aggression or biting, Mr Paw Pet Grooming Corp reserves the right to refuse service and all bites will be reported to the local authorities as required by law.</li>
+                        <li data-i18n="liability2">I understand that I am liable for any medical care expenses and damages that result from injuries caused by my pet.</li>
+                        <li data-i18n="liability3">I expressly waive and relinquish any and all claims against Mr Paw Pet Grooming Corp, except for those arising from proven negligence on the part of Mr Paw Pet Grooming Corp.</li>
+                        <li data-i18n="liability4">I have disclosed to Mr Paw Pet Grooming Corp all known dangers associated with my pet.</li>
+                        <li data-i18n="liability6">If any medical problems develop while my pet is in the care of Mr Paw Pet Grooming Corp, I authorize Mr Paw Pet Grooming Corp to do whatever is necessary for the safety, health and well being of my pet. Further, I assume full financial responsibility for any and all expenses incurred.</li>
+                    </ol>
+
+                    <p class="terms-ack" data-i18n="acknowledgementText">I have read all of the information on this document concerning risks, liability and payment requirements and agree and comply.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contacto">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-card" data-reveal>
+                        <p class="kicker" data-i18n="contactKicker">Contacto</p>
+                        <h2 data-i18n="contactTitle">Teléfono, correo, redes y mapa</h2>
+                        <p class="contact-lead" data-i18n="contactLead">Estamos para ayudarte. Escríbenos, llámanos o visítanos en redes.</p>
+
+                        <ul class="contact-list">
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-paw" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactBusiness">Proyecto</span>
+                                    <span class="contact-value">Mr Paw Pet Grooming</span>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-user" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactPerson">Groomer</span>
+                                    <span class="contact-value">Leon</span>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactPhone">Teléfono</span>
+                                    <a class="contact-value" href="tel:+13053605021">305-360-5021</a>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactEmail">Correo</span>
+                                    <a class="contact-value" href="mailto:mrpawgrooming@outlook.com">mrpawgrooming@outlook.com</a>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactArea">Área de servicio</span>
+                                    <span class="contact-value" data-i18n="contactAreaValue">Sunny Isles Beach, Aventura, Bal Harbour, Bay Harbor Islands, Miami Beach, North Miami Beach, Hallandale y Hollywood</span>
+                                </div>
+                            </li>
+                            <li class="contact-item">
+                                <span class="contact-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+                                <div>
+                                    <span class="contact-label" data-i18n="contactHours">Horario</span>
+                                    <span class="contact-value" data-i18n="contactHoursValue">Diario: 8 a.m.–7 p.m.</span>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="social-links">
+                            <a class="social-btn social-instagram" href="https://www.instagram.com/mrpawgrooming" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a class="social-btn social-facebook" href="https://www.facebook.com/people/Mr-Paw-Grooming/61575730335062/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a class="social-btn social-whatsapp" href="https://wa.me/13053605021" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="map-wrap" data-reveal>
+                        <iframe
+                            title="Mapa de servicio de Mr Paw"
+                            data-i18n-title-attr="serviceMapTitle"
+                            src="https://www.google.com/maps?q=Sunny+Isles+Beach,+FL&output=embed"
+                            loading="lazy"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <img class="footer-logo" src="img/logo.png?v=20260402134318" alt="Logo de Mr Paw" data-i18n-alt="brandLogoAlt">
+                <p>&copy; <span id="year"></span> Mr Paw Pet Grooming</p>
+            </div>
+            <p data-i18n="footerTagline">Grooming móvil para perros y gatos</p>
+            <nav class="footer-links" aria-label="Enlaces del sitio">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="about.html">Nosotros</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="tipo-terminos.html">Agendar</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+            <div class="footer-meta" aria-label="Recursos tecnicos del sitio">
+                <a href="sitemap.xml?v=20260402134318" target="_blank" rel="noopener noreferrer">Sitemap</a>
+                <a href="robots.txt?v=20260402134318" target="_blank" rel="noopener noreferrer">Robots</a>
+            </div>
+            <a class="footer-marketing" href="https://crescendodigitalmarketingagency.com/" target="_blank" rel="noopener noreferrer" aria-label="Maketing By Crescendo Digital Marketing Agency">
+                <span>Maketing By</span>
+                <img class="footer-marketing-logo" src="img/crescendo.png?v=20260402134318" alt="Crescendo Digital Marketing Agency">
+            </a>
+        </div>
+    </footer>
+
+    <script
+        src="https://cdn.apigateway.co/review-widget-client..prod/sdk.js"
+        defer
+    ></script>
+    <script src="script.js?v=20260402134318"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
