@@ -349,9 +349,17 @@
                 return dictionary[key] || english[key] || fallback;
             };
 
-            const iphoneContactName = `${ownerName} - ${petName}`;
-            const iphoneNotesParts = [
-                `${t("formWaPet", "Pet")}: ${petName}${petSpecies ? ` (${petSpecies})` : ""}`,
+            const ownerContactBlock = [
+                "OWNER CONTACT - COPY THIS",
+                `${t("formWaName", "Name")}: ${ownerName}`,
+                `${t("formWaPhone", "Phone")}: ${ownerPhone}`,
+                `${t("formWaAddress", "Address")}: ${ownerAddress}`
+            ];
+
+            const petBookingBlock = [
+                "PET DETAILS - COPY THIS",
+                `${t("formWaName", "Name")}: ${petName}`,
+                `${t("formWaSpecies", "Species")}: ${petSpecies}`,
                 petBreed ? `${t("formWaBreed", "Breed")}: ${petBreed}` : null,
                 petAge ? `${t("formWaAge", "Age")}: ${petAge}` : null,
                 petWeight ? `${t("formWaWeight", "Weight")}: ~${petWeight} lbs` : null,
@@ -361,28 +369,12 @@
 
             const msg = [
                 `*${t("formWaHeader", "Mr Paw Pet Grooming - Intake Form")}*`,
-                "────────────────",
-                `*${t("formWaOwner", "Owner")}*`,
-                `${t("formWaName", "Name")}: ${ownerName}`,
-                `${t("formWaPhone", "Phone")}: ${ownerPhone}`,
-                `${t("formWaAddress", "Address")}: ${ownerAddress}`,
                 "",
-                `*${t("formWaPet", "Pet")}*`,
-                `${t("formWaName", "Name")}: ${petName}`,
-                `${t("formWaSpecies", "Species")}: ${petSpecies}`,
-                petBreed ? `${t("formWaBreed", "Breed")}: ${petBreed}` : null,
-                petAge ? `${t("formWaAge", "Age")}: ${petAge}` : null,
-                petWeight ? `${t("formWaWeight", "Weight")}: ~${petWeight} lbs` : null,
-                `${t("formWaService", "Service")}: ${petService}`,
-                petNotes ? `${t("formWaNotes", "Notes")}: ${petNotes}` : null,
+                ...ownerContactBlock,
+                "",
+                ...petBookingBlock,
                 "",
                 `*${t("formWaAccepted", "Terms and release form accepted.")}*`,
-                "",
-                "COPY/PASTE - IPHONE CONTACT",
-                `Contact Name: ${iphoneContactName}`,
-                `Mobile: ${ownerPhone}`,
-                `Address: ${ownerAddress}`,
-                `Notes: ${iphoneNotesParts.join(" | ")}`
             ].filter(line => line !== null).join("\n");
 
             const waNumber = "13053605021";
