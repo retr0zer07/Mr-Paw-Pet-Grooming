@@ -11,7 +11,7 @@ const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
 while (walker.nextNode()) {
   const node = walker.currentNode;
   const original = node.nodeValue.trim();
-  if (translations[original] && !node.parentElement.closest('script, noscript, [aria-hidden="true"], .language-switch')) {
+  if ((translations[original] || isDynamicTranslation(original)) && !node.parentElement.closest('script, noscript, [aria-hidden="true"], .language-switch')) {
     textNodes.push({ node, original, before: node.nodeValue.match(/^\s*/)[0], after: node.nodeValue.match(/\s*$/)[0] });
   }
 }
@@ -28,6 +28,11 @@ document.querySelectorAll('[aria-label], [title], img[alt], meta[name="descripti
 });
 
 function translate(text) {
+  const transformation = text.match(/^Transformation (\d+)$/);
+  if (transformation) {
+    const labels = { es: `Transformación ${transformation[1]}`, ru: `Преображение ${transformation[1]}`, pt: `Transformação ${transformation[1]}` };
+    return language === 'en' ? text : labels[language];
+  }
   const galleryResult = text.match(/^Grooming result (\d+)$/);
   if (galleryResult) {
     const labels = { es: `Resultado de grooming ${galleryResult[1]}`, ru: `Результат груминга ${galleryResult[1]}`, pt: `Resultado de grooming ${galleryResult[1]}` };
@@ -47,7 +52,7 @@ function translate(text) {
 }
 
 function isDynamicTranslation(text) {
-  return /^(?:Grooming result|Before grooming transformation|After grooming transformation) \d+$/.test(text);
+  return /^(?:Grooming result|Before grooming transformation|After grooming transformation|Transformation) \d+$/.test(text);
 }
 
 function updateMenuLabel() {
