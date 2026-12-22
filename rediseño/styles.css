@@ -489,8 +489,290 @@ h1 { max-width: 720px; margin: 27px 0 24px; font-size: clamp(58px, 6.5vw, 92px);
   .map-card iframe { height: 305px; }
 }
 
+/* Mobile-first readability and touch targets */
+body {
+  font-size: 16px;
+  line-height: 1.6;
+  padding-bottom: 104px;
+}
+
+.topbar,
+.brand small,
+.language-switch button,
+.eyebrow,
+.hero-note,
+.hero-bottom,
+.benefit-inner,
+.card-top,
+.hero-proof span,
+.extras,
+.about-art figcaption,
+.about-features span,
+.about-features small,
+.transformation-stat span,
+.before-after-label,
+.home-before-after figcaption,
+.before-after-pair figcaption,
+.compare-label,
+.compare-controls span,
+.price-tag,
+.price-card li small,
+.pricing-note,
+.size-card span,
+.size-card p,
+.release-block p,
+.release-block li,
+.form-note,
+.map-card-link,
+.footer-inner > p,
+.footer-inner > small,
+.compare-case-label,
+.compare-case-number,
+.compare-pair figcaption {
+  font-size: max(0.8125rem, 13px);
+}
+
+.navigation > a:not(.button),
+.button,
+.text-link,
+.service-card a,
+.about-features strong,
+.confidence-list li,
+.process-list p,
+.price-card > p,
+.price-card li,
+.addons li,
+.price-card > a,
+.faq-list summary,
+.faq-list details p,
+.booking-grid .booking-note,
+.terms-checkbox,
+.form-fields label,
+.contact-details,
+.footer-links,
+.floating-book,
+.page-hero-grid p:not(.eyebrow),
+.page-hero-center > p:not(.eyebrow),
+.story-grid p:not(.eyebrow),
+.value-grid p,
+.journey-list-large p,
+.about-stats-panel span,
+.full-gallery-cta p,
+.booking-sidebar p,
+.booking-sidebar li {
+  font-size: 1rem;
+}
+
+.button,
+.text-link,
+.navigation > a:not(.button),
+.footer-links a,
+.service-card a,
+.price-card > a,
+.map-card-link {
+  min-height: 44px;
+}
+
+.button,
+.floating-book {
+  font-weight: 800;
+}
+
+.form-fields input,
+.form-fields select,
+.form-fields textarea {
+  min-height: 50px;
+  font-size: 1rem;
+}
+
+.floating-contact {
+  position: fixed;
+  z-index: 1200;
+  left: 50%;
+  bottom: max(12px, env(safe-area-inset-bottom));
+  width: fit-content;
+  min-height: 0;
+  max-width: calc(100% - 20px);
+  padding: 9px 10px;
+  gap: 9px;
+  border: 1px solid rgba(255, 255, 255, .82);
+  border-radius: 999px;
+  background: rgba(255, 250, 252, .88);
+  box-shadow: 0 14px 38px rgba(48, 41, 51, .28);
+  backdrop-filter: blur(16px);
+  transform: translateX(-50%);
+}
+
+.floating-contact-btn {
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  border: 2px solid rgba(255, 255, 255, .72);
+  box-shadow: 0 8px 18px rgba(48, 41, 51, .2);
+  transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.floating-contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(48, 41, 51, .28);
+}
+
+.floating-contact-btn:focus-visible {
+  outline: 3px solid #b56080;
+  outline-offset: 3px;
+}
+
+.floating-contact-btn.social-whatsapp {
+  width: 56px;
+  height: 56px;
+  flex-basis: 56px;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  animation: floating-whatsapp-glow 1.9s ease-in-out infinite;
+}
+
+.floating-contact-btn.social-instagram {
+  background: linear-gradient(135deg, #f58529, #dd2a7b 45%, #8134af 72%, #515bd4);
+}
+
+.floating-contact-btn.social-facebook {
+  background: linear-gradient(135deg, #1877f2, #0f5ac1);
+}
+
+.floating-contact-btn.social-maps {
+  background: linear-gradient(135deg, #fff, #eaf3ef);
+  color: #1f9d55;
+}
+
+.floating-book {
+  min-height: 50px;
+  margin-left: 1px;
+  padding: 13px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #c36e8e, #974b6b);
+  white-space: nowrap;
+}
+
+@keyframes floating-whatsapp-glow {
+  0%, 100% { box-shadow: 0 8px 18px rgba(48, 41, 51, .2), 0 0 0 0 rgba(37, 211, 102, .4); }
+  50% { box-shadow: 0 12px 24px rgba(48, 41, 51, .28), 0 0 0 8px rgba(37, 211, 102, .08); }
+}
+
+@media (max-width: 600px) {
+  body {
+    line-height: 1.65;
+    padding-bottom: 92px;
+  }
+
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .button,
+  .text-link {
+    font-size: 1rem;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .hero-actions,
+  .contact-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .navigation > a:not(.button) {
+    padding: 16px 14px;
+    font-size: 1rem;
+  }
+
+  .benefit-inner,
+  .hero-bottom {
+    line-height: 1.5;
+  }
+
+  .hero-bottom {
+    display: grid;
+    gap: 8px;
+  }
+
+  .page-hero-grid h1 {
+    font-size: clamp(2.75rem, 14vw, 4rem);
+  }
+
+  .page-hero-grid p:not(.eyebrow),
+  .hero-description,
+  .section-heading > p,
+  .about-copy > p:not(.eyebrow),
+  .confidence-copy > p:not(.eyebrow),
+  .transformation-copy > p:not(.eyebrow),
+  .contact > div > p:not(.eyebrow) {
+    font-size: 1rem;
+  }
+
+  .floating-contact {
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: calc(100% - 16px);
+    justify-content: center;
+    gap: 7px;
+    padding: 8px;
+  }
+
+  .floating-contact-btn.social-phone,
+  .floating-contact-btn.social-email {
+    display: none;
+  }
+
+  .floating-contact-btn.social-whatsapp,
+  .floating-contact-btn.social-instagram,
+  .floating-contact-btn.social-facebook,
+  .floating-contact-btn.social-maps {
+    display: grid;
+  }
+
+  .floating-contact-btn,
+  .floating-contact-btn.social-whatsapp {
+    width: 50px;
+    height: 50px;
+    flex-basis: 50px;
+  }
+
+  .floating-contact-btn svg,
+  .floating-contact-btn.social-maps svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .floating-book {
+    min-height: 50px;
+    padding-inline: 15px;
+    font-size: .9375rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .floating-contact {
+    gap: 5px;
+  }
+
+  .floating-contact-btn,
+  .floating-contact-btn.social-whatsapp {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+  }
+
+  .floating-book {
+    min-height: 46px;
+    padding-inline: 12px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
   .js [data-reveal] { opacity: 1; transform: none; }
+  .floating-contact-btn.social-whatsapp { animation: none; }
 }
