@@ -1078,12 +1078,15 @@ a {
 }
 
 .detailed-pricing-card.is-addons {
+    grid-column: 1 / -1;
     padding-right: 18px;
     background: linear-gradient(160deg, rgba(255, 246, 233, 0.98), rgba(247, 243, 255, 0.94));
 }
 
 .detailed-pricing-card.is-addons .addons-list {
     margin-top: 14px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
 }
 
 .portfolio {
@@ -2338,8 +2341,16 @@ body.gallery-lightbox-open {
     .hero-video {
         object-position: 62% center;
         transform: scale(1.02);
-        filter: blur(2px);
+        filter: blur(1px);
         animation-duration: 16s;
+    }
+
+    .hero::before {
+        background: linear-gradient(105deg, rgba(36, 37, 58, 0.42) 10%, rgba(var(--sky-rgb), 0.2) 53%, rgba(var(--pink-rgb), 0.28) 100%);
+    }
+
+    .hero::after {
+        background: rgba(20, 22, 31, 0.06);
     }
 
     .hero-copy h1 {
@@ -2468,6 +2479,10 @@ body.gallery-lightbox-open {
         padding-right: 134px;
     }
 
+    .detailed-pricing-card.is-addons .addons-list {
+        grid-template-columns: 1fr;
+    }
+
     .detailed-pricing-photo {
         width: 100px;
         height: 100px;
@@ -2565,7 +2580,7 @@ body.gallery-lightbox-open {
     .hero-video {
         object-position: 68% center;
         transform: scale(1);
-        filter: blur(1.5px);
+        filter: blur(.6px);
     }
 
     .eyebrow,
