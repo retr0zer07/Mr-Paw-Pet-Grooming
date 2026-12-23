@@ -33,30 +33,11 @@ button, input, select { font: inherit; }
 .navigation > a:not(.button):hover, .text-link:hover, .footer a:hover { color: var(--rose); }
 .navigation > a[aria-current="page"]:not(.button) { color: var(--rose); text-decoration: underline; text-underline-offset: 6px; }
 .button { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; gap: 25px; padding: 15px 22px; border: 1px solid transparent; border-radius: 2px; font-size: 11px; font-weight: 700; letter-spacing: .025em; text-decoration: none; transition: background .2s, color .2s; cursor: pointer; }
-.arrow-icon { width: 13px; height: 13px; position: relative; display: inline-block; flex: 0 0 auto; vertical-align: -.18em; }
-.arrow-icon::before { content: ""; position: absolute; inset: 1px; border-top: 1.7px solid currentColor; border-right: 1.7px solid currentColor; }
-.arrow-out::before { transform: translate(-1px,1px) rotate(-2deg); }
-.arrow-out::after { content: ""; position: absolute; width: 10px; height: 1.7px; right: 1px; top: 6px; background: currentColor; transform: rotate(-45deg); transform-origin: right center; }
-.arrow-down { transform: rotate(135deg); }
-.arrow-left { transform: rotate(-135deg); }
-.arrow-right { transform: rotate(45deg); }
-.gallery-arrow .arrow-icon::before {
-  inset: 0;
-  border: 0;
-  background: none;
-}
-.gallery-arrow .arrow-left::after,
-.gallery-arrow .arrow-right::after {
-  content: "‹";
-  position: absolute;
-  inset: -4px 0 0;
-  display: grid;
-  place-items: center;
-  font: 28px/1 Arial, sans-serif;
-}
-.gallery-arrow .arrow-right::after { content: "›"; }
-.gallery-arrow .arrow-left,
-.gallery-arrow .arrow-right { transform: none; }
+.arrow-icon { width: 16px; height: 16px; position: relative; display: inline-grid; place-items: center; flex: 0 0 auto; font: 16px/1 Arial, sans-serif; vertical-align: -.18em; }
+.arrow-icon::before { content: "↗"; display: block; line-height: 1; }
+.arrow-down::before { content: "↓"; }
+.arrow-left::before { content: "‹"; font-size: 28px; transform: translateY(-2px); }
+.arrow-right::before { content: "›"; font-size: 28px; transform: translateY(-2px); }
 .button-dark { background: #b56080; color: white; }
 .button-dark:hover { background: #9e4c6e; }
 .button-light { background: var(--paper); color: var(--ink); }
